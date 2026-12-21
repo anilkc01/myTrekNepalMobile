@@ -4,9 +4,9 @@ import 'package:mytreknepal/pages/dashboard_page.dart';
 import 'package:mytreknepal/pages/guide_verify_page.dart';
 import 'package:mytreknepal/pages/login_page.dart';
 import 'package:mytreknepal/pages/role_selection_page.dart';
-import 'package:mytreknepal/widgets/button_widget.dart';
-import 'package:mytreknepal/widgets/inputfield_widget.dart';
-import 'package:mytreknepal/widgets/top_bar_widget.dart';
+import 'package:mytreknepal/widgets/buttons/button_widget.dart';
+import 'package:mytreknepal/widgets/inputs/inputfield_widget.dart';
+import 'package:mytreknepal/widgets/layout/top_bar_widget.dart';
 
 class RegisterPage extends StatefulWidget {
   final UserRole role;
