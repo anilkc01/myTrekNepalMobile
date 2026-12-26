@@ -14,10 +14,20 @@ class TrekkerNavbarWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final double bottomInset = MediaQuery.of(context).padding.bottom;
+
     return SafeArea(
-      minimum: const EdgeInsets.only(bottom: 16),
+      top: false,
+      bottom: false,
       child: Container(
-        margin: const EdgeInsets.symmetric(horizontal: 16),
+        // Sits close to the bottom edge, but stays above the tall
+        // back/home/recents buttons some Android phones have
+        margin: EdgeInsets.fromLTRB(
+          16,
+          0,
+          16,
+          bottomInset > 40 ? bottomInset : 14,
+        ),
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(40),
           boxShadow: const [
