@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:mytreknepal/pages/login_page.dart';
+import 'package:mytreknepal/pages/auth/login_page.dart';
 import 'package:mytreknepal/widgets/buttons/button_widget.dart';
 import 'package:mytreknepal/widgets/cards/onboarding_slide_widget.dart';
 

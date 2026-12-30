@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:mytreknepal/pages/splash_page.dart';
+import 'package:mytreknepal/pages/onboarding/splash_page.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:mytreknepal/pages/onboarding_page.dart';
+import 'package:mytreknepal/pages/onboarding/onboarding_page.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});

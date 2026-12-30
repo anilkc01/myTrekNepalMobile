@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:mytreknepal/models/login_model.dart';
-import 'package:mytreknepal/pages/dashboard_page.dart';
-import 'package:mytreknepal/pages/role_selection_page.dart';
+import 'package:mytreknepal/pages/auth/role_selection_page.dart';
+import 'package:mytreknepal/pages/dashboard/dashboard_page.dart';
 import 'package:mytreknepal/widgets/buttons/button_widget.dart';
 import 'package:mytreknepal/widgets/inputs/inputfield_widget.dart';
 import 'package:mytreknepal/widgets/layout/top_bar_widget.dart';
